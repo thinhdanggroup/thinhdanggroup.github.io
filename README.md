@@ -149,6 +149,13 @@ The skill lives in `.claude/skills/daily-post/`; its scripts live in
 `script/daily_post/`. Scheduling is deliberately not included — wire `run.sh` into
 cron, launchd, or a workflow yourself.
 
+**Chatting about a topic instead of scheduling a run?** Use
+`.claude/skills/pick-topic/` — it researches candidates, lets you choose one in
+conversation, queues your pick at the top of `_data/topic_queue.yml`, and then
+runs this same pipeline through the `blog` skill. `daily-post` itself never
+asks a question, by design, so it is the wrong entry point for an interactive
+session.
+
 ### Before the first run
 
 1. `make install` — provides `bundle`, which full (non-`--fast`) preflight needs;
