@@ -8,6 +8,22 @@
 # category: one of ai-engineering, databases, distributed-systems, infrastructure,
 #           python, software-engineering, web-development
 topics:
+  - id: why-claude-s-prompt-cache-costs-more-than-gpt-s-for-the-exact-same-pause
+    title: Why Claude's prompt cache costs more than GPT's for the exact same 
+      pause
+    angle: Walk through the mechanical reason Claude's 5-minute default TTL and 
+      GPT's 30-minute floor produce wildly different real-world cache-hit costs 
+      on identical usage patterns, using Requesty's measured hit-rate and 
+      billing data (81.2% vs 2.3% miss rate on 5-30 min pauses; 23.1% vs 9.3% of
+      monthly bill lost to rebuilds).
+    category: ai-engineering
+    tags:
+      - llm
+      - prompt-caching
+      - anthropic
+      - openai
+      - cost-optimization
+    status: queued
   - id: agent-separation-of-duties
     title: "Agent Separation of Duties: The Architecture That Dropped Attack Success
       from 98% to 7%"
