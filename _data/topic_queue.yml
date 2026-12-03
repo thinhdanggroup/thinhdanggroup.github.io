@@ -57,7 +57,7 @@ topics:
       - mvcc
       - sharding
       - nsdi
-    status: queued
+    status: rejected
   - id: why-claude-s-prompt-cache-costs-more-than-gpt-s-for-the-exact-same-pause
     title: Why Claude's prompt cache costs more than GPT's for the exact same pause
     angle: Walk through the mechanical reason Claude's 5-minute default TTL and GPT's
