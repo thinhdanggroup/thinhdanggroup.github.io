@@ -23,8 +23,9 @@ topics:
       - mvcc
       - sharding
       - nsdi
-    status: claimed
+    status: published
     claimed_on: '2026-12-03'
+    slug: metadb-filesystem-aware-database
   - id: 
       metadb-what-happens-when-you-stop-treating-the-database-under-your-filesystem-as-a-black-box
     title: 'MetaDB: what happens when you stop treating the database under your filesystem
