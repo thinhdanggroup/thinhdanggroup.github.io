@@ -12,11 +12,10 @@ topics:
       metadb-what-happens-when-you-stop-treating-the-database-under-your-filesystem-as-a-black-box-3
     title: 'MetaDB: what happens when you stop treating the database under your filesystem
       as a black box'
-    angle: Explain Baidu's three-part redesign — tree-topology-induced sharding,
-      semantic-aware off-critical-path processing, and a lifecycle-aware MVCC 
-      storage engine — built specifically for filesystem-metadata workloads, and
-      why it gets 2.2-4.1x the throughput of a general-purpose database at 1000+
-      node, exabyte scale.
+    angle: Explain Baidu's three-part redesign — tree-topology-induced sharding, semantic-aware
+      off-critical-path processing, and a lifecycle-aware MVCC storage engine — built
+      specifically for filesystem-metadata workloads, and why it gets 2.2-4.1x the
+      throughput of a general-purpose database at 1000+ node, exabyte scale.
     category: databases
     tags:
       - distributed-databases
@@ -24,16 +23,15 @@ topics:
       - mvcc
       - sharding
       - nsdi
-    status: queued
+    status: rejected
   - id: 
       metadb-what-happens-when-you-stop-treating-the-database-under-your-filesystem-as-a-black-box-2
     title: 'MetaDB: what happens when you stop treating the database under your filesystem
       as a black box'
-    angle: Explain Baidu's three-part redesign — tree-topology-induced sharding,
-      semantic-aware off-critical-path processing, and a lifecycle-aware MVCC 
-      storage engine — built specifically for filesystem-metadata workloads, and
-      why it gets 2.2-4.1x the throughput of a general-purpose database at 1000+
-      node, exabyte scale.
+    angle: Explain Baidu's three-part redesign — tree-topology-induced sharding, semantic-aware
+      off-critical-path processing, and a lifecycle-aware MVCC storage engine — built
+      specifically for filesystem-metadata workloads, and why it gets 2.2-4.1x the
+      throughput of a general-purpose database at 1000+ node, exabyte scale.
     category: databases
     tags:
       - distributed-databases
@@ -48,11 +46,10 @@ topics:
       metadb-what-happens-when-you-stop-treating-the-database-under-your-filesystem-as-a-black-box
     title: 'MetaDB: what happens when you stop treating the database under your filesystem
       as a black box'
-    angle: Explain Baidu's three-part redesign — tree-topology-induced sharding,
-      semantic-aware off-critical-path processing, and a lifecycle-aware MVCC 
-      storage engine — built specifically for filesystem-metadata workloads, and
-      why it gets 2.2-4.1x the throughput of a general-purpose database at 1000+
-      node, exabyte scale.
+    angle: Explain Baidu's three-part redesign — tree-topology-induced sharding, semantic-aware
+      off-critical-path processing, and a lifecycle-aware MVCC storage engine — built
+      specifically for filesystem-metadata workloads, and why it gets 2.2-4.1x the
+      throughput of a general-purpose database at 1000+ node, exabyte scale.
     category: databases
     tags:
       - distributed-databases
@@ -62,13 +59,11 @@ topics:
       - nsdi
     status: queued
   - id: why-claude-s-prompt-cache-costs-more-than-gpt-s-for-the-exact-same-pause
-    title: Why Claude's prompt cache costs more than GPT's for the exact same 
-      pause
-    angle: Walk through the mechanical reason Claude's 5-minute default TTL and 
-      GPT's 30-minute floor produce wildly different real-world cache-hit costs 
-      on identical usage patterns, using Requesty's measured hit-rate and 
-      billing data (81.2% vs 2.3% miss rate on 5-30 min pauses; 23.1% vs 9.3% of
-      monthly bill lost to rebuilds).
+    title: Why Claude's prompt cache costs more than GPT's for the exact same pause
+    angle: Walk through the mechanical reason Claude's 5-minute default TTL and GPT's
+      30-minute floor produce wildly different real-world cache-hit costs on identical
+      usage patterns, using Requesty's measured hit-rate and billing data (81.2% vs
+      2.3% miss rate on 5-30 min pauses; 23.1% vs 9.3% of monthly bill lost to rebuilds).
     category: ai-engineering
     tags:
       - llm
