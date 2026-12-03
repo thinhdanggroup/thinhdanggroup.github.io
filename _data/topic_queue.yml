@@ -71,8 +71,9 @@ topics:
       - anthropic
       - openai
       - cost-optimization
-    status: claimed
+    status: published
     claimed_on: '2026-12-04'
+    slug: claude-prompt-cache-pause-tax
   - id: agent-separation-of-duties
     title: "Agent Separation of Duties: The Architecture That Dropped Attack Success
       from 98% to 7%"
