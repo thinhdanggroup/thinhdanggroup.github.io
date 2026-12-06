@@ -9,13 +9,34 @@
 #           python, software-engineering, web-development
 topics:
   - id: 
+      dbgos-an-operating-system-kernel-with-no-threads-no-locks-and-no-blocking-calls-at-all
+    title: 'DbgOS: An Operating System Kernel With No Threads, No Locks, and No Blocking
+      Calls At All'
+    angle: "Tim Misiak's hobby OS (blog post dated 2026-12-03) replaces threads with
+      Carl Hewitt's 1973 actor model as the sole concurrency primitive: every actor
+      has a private mailbox, no kernel or SDK call is allowed to block, handlers must
+      run to completion inside a bounded time window or get killed, and there are
+      no writable shared segments -- so locks become structurally impossible rather
+      than just discouraged. The payoff is hot-swapping whole modules (UI, drivers,
+      apps) without a reboot or losing state, which the author ties explicitly to
+      LLM agents iterating on running code."
+    category: distributed-systems
+    tags:
+      - operating-systems
+      - actor-model
+      - rust
+      - concurrency
+      - hot-swap
+    status: queued
+  - id: 
       metadb-what-happens-when-you-stop-treating-the-database-under-your-filesystem-as-a-black-box-3
     title: 'MetaDB: what happens when you stop treating the database under your filesystem
       as a black box'
-    angle: Explain Baidu's three-part redesign — tree-topology-induced sharding, semantic-aware
-      off-critical-path processing, and a lifecycle-aware MVCC storage engine — built
-      specifically for filesystem-metadata workloads, and why it gets 2.2-4.1x the
-      throughput of a general-purpose database at 1000+ node, exabyte scale.
+    angle: Explain Baidu's three-part redesign — tree-topology-induced sharding,
+      semantic-aware off-critical-path processing, and a lifecycle-aware MVCC 
+      storage engine — built specifically for filesystem-metadata workloads, and
+      why it gets 2.2-4.1x the throughput of a general-purpose database at 1000+
+      node, exabyte scale.
     category: databases
     tags:
       - distributed-databases
@@ -28,10 +49,11 @@ topics:
       metadb-what-happens-when-you-stop-treating-the-database-under-your-filesystem-as-a-black-box-2
     title: 'MetaDB: what happens when you stop treating the database under your filesystem
       as a black box'
-    angle: Explain Baidu's three-part redesign — tree-topology-induced sharding, semantic-aware
-      off-critical-path processing, and a lifecycle-aware MVCC storage engine — built
-      specifically for filesystem-metadata workloads, and why it gets 2.2-4.1x the
-      throughput of a general-purpose database at 1000+ node, exabyte scale.
+    angle: Explain Baidu's three-part redesign — tree-topology-induced sharding,
+      semantic-aware off-critical-path processing, and a lifecycle-aware MVCC 
+      storage engine — built specifically for filesystem-metadata workloads, and
+      why it gets 2.2-4.1x the throughput of a general-purpose database at 1000+
+      node, exabyte scale.
     category: databases
     tags:
       - distributed-databases
@@ -46,10 +68,11 @@ topics:
       metadb-what-happens-when-you-stop-treating-the-database-under-your-filesystem-as-a-black-box
     title: 'MetaDB: what happens when you stop treating the database under your filesystem
       as a black box'
-    angle: Explain Baidu's three-part redesign — tree-topology-induced sharding, semantic-aware
-      off-critical-path processing, and a lifecycle-aware MVCC storage engine — built
-      specifically for filesystem-metadata workloads, and why it gets 2.2-4.1x the
-      throughput of a general-purpose database at 1000+ node, exabyte scale.
+    angle: Explain Baidu's three-part redesign — tree-topology-induced sharding,
+      semantic-aware off-critical-path processing, and a lifecycle-aware MVCC 
+      storage engine — built specifically for filesystem-metadata workloads, and
+      why it gets 2.2-4.1x the throughput of a general-purpose database at 1000+
+      node, exabyte scale.
     category: databases
     tags:
       - distributed-databases
@@ -59,11 +82,13 @@ topics:
       - nsdi
     status: rejected
   - id: why-claude-s-prompt-cache-costs-more-than-gpt-s-for-the-exact-same-pause
-    title: Why Claude's prompt cache costs more than GPT's for the exact same pause
-    angle: Walk through the mechanical reason Claude's 5-minute default TTL and GPT's
-      30-minute floor produce wildly different real-world cache-hit costs on identical
-      usage patterns, using Requesty's measured hit-rate and billing data (81.2% vs
-      2.3% miss rate on 5-30 min pauses; 23.1% vs 9.3% of monthly bill lost to rebuilds).
+    title: Why Claude's prompt cache costs more than GPT's for the exact same 
+      pause
+    angle: Walk through the mechanical reason Claude's 5-minute default TTL and 
+      GPT's 30-minute floor produce wildly different real-world cache-hit costs 
+      on identical usage patterns, using Requesty's measured hit-rate and 
+      billing data (81.2% vs 2.3% miss rate on 5-30 min pauses; 23.1% vs 9.3% of
+      monthly bill lost to rebuilds).
     category: ai-engineering
     tags:
       - llm
